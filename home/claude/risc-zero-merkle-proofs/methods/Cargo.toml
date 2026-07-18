@@ -1,0 +1,10 @@
+[package]
+name = "merkle-methods"
+version = "0.1.0"
+edition = "2021"
+
+[build-dependencies]
+risc0-build = { workspace = true }
+
+[dependencies]
+risc0-zkvm = { workspace = true }

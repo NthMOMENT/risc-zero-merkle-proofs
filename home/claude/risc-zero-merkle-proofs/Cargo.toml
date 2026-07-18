@@ -1,0 +1,10 @@
+[workspace]
+members = ["host", "guest", "methods"]
+resolver = "2"
+
+[workspace.dependencies]
+risc0-zkvm = { version = "1.2.0", features = ["std"] }
+risc0-build = "1.2.0"
+serde = { version = "1.0", features = ["derive"] }
+sha2 = "0.10"
+hex = "0.4"

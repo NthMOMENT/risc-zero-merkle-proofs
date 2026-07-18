@@ -1,0 +1,19 @@
+[package]
+name = "merkle-host"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+risc0-zkvm = { workspace = true }
+merkle-methods = { path = "../methods" }
+serde = { workspace = true }
+serde_json = "1.0"
+sha2 = { workspace = true }
+hex = { workspace = true }
+poseidon-rs = "0.0.9"
+num-bigint = "0.4"
+anyhow = "1.0"
+
+[[bin]]
+name = "merkle-host"
+path = "src/main.rs"

@@ -1,0 +1,16 @@
+[package]
+name = "merkle-guest"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+risc0-zkvm = { workspace = true }
+serde = { workspace = true }
+sha2 = { workspace = true }
+
+# Poseidon hash — ZK optimised
+poseidon-rs = "0.0.9"
+
+[[bin]]
+name = "merkle-guest"
+path = "src/main.rs"
